@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Forkcast — Make the call. Learn from it.</title>
+  <desc id="desc">An original sage-and-paper illustration of a path branching into considered choices.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f1e9"/>
+      <stop offset="1" stop-color="#e7e9df"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfd9c4"/>
+      <stop offset="1" stop-color="#b9c6aa"/>
+    </linearGradient>
+    <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r=".7" fill="#52574c" opacity=".08"/>
+      <circle cx="21" cy="25" r=".55" fill="#52574c" opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#paper)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grain)"/>
+  <path d="M715 360C759 300 751 252 804 214c52-38 119-36 147-99 17-39 6-84-15-115" fill="none" stroke="#9eaa91" stroke-width="2" opacity=".42"/>
+  <path d="M716 360c30-67 4-99 39-133 41-40 97-25 135-55 38-31 38-72 74-102 21-18 50-28 82-33" fill="none" stroke="#a9b39d" stroke-width="2" opacity=".5"/>
+  <path d="M743 359c58-46 112-49 140-100 27-48 12-81 47-112 32-29 74-37 124-32" fill="none" stroke="#b3a5bd" stroke-width="2" opacity=".36"/>
+  <circle cx="805" cy="214" r="13" fill="#e4e9dc" stroke="#8f9e81" stroke-width="2"/>
+  <circle cx="936" cy="115" r="10" fill="#e8dfd3" stroke="#b38e70" stroke-width="2"/>
+  <circle cx="973" cy="60" r="8" fill="#e4deea" stroke="#9d8caf" stroke-width="2"/>
+  <circle cx="930" cy="147" r="5" fill="#a2ae95"/>
+  <circle cx="1040" cy="172" r="5" fill="#c19a7b"/>
+  <circle cx="1038" cy="73" r="5" fill="#a998b8"/>
+  <g transform="translate(82 77)">
+    <rect width="54" height="54" rx="17" fill="#32372d"/>
+    <path d="M19 39V15h18v6H25v4h10v6H25v8z" fill="#f3f2ea"/>
+    <circle cx="39" cy="37" r="3" fill="#a8b598"/>
+  </g>
+  <text x="82" y="175" fill="#777e6f" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">A PRIVATE DECISION JOURNAL</text>
+  <text x="78" y="247" fill="#292d26" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-2">Make the call.</text>
+  <text x="78" y="307" fill="#7e8d70" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-style="italic" letter-spacing="-2">Learn from it.</text>
+  <text x="827" y="300" fill="#7e8075" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">THINK  ·  CHOOSE  ·  REFLECT</text>
+</svg>
