@@ -362,5 +362,22 @@ function showToast(message) {
   showToast.timeout = setTimeout(() => toast.classList.remove("show"), 2400);
 }
 
+function setTheme(theme) {
+  const isDark = theme === "dark";
+  document.body.classList.toggle("dark", isDark);
+  localStorage.setItem("forkcast-theme", isDark ? "dark" : "light");
+  document.querySelector('meta[name="theme-color"]').content = isDark ? "#191a16" : "#f5f4f0";
+  const label = `Switch to ${isDark ? "light" : "dark"} theme`;
+  $("#themeToggleLabel").textContent = label;
+  $("#themeToggle").setAttribute("aria-label", label);
+  $("#mobileThemeToggle").setAttribute("aria-label", label);
+  $("#mobileThemeToggle").title = label;
+  $("#mobileThemeToggle").textContent = isDark ? "☀" : "◐";
+}
+
+$("#themeToggle").addEventListener("click", () => setTheme(document.body.classList.contains("dark") ? "light" : "dark"));
+$("#mobileThemeToggle").addEventListener("click", () => setTheme(document.body.classList.contains("dark") ? "light" : "dark"));
+setTheme(localStorage.getItem("forkcast-theme") === "dark" ? "dark" : "light");
+
 $("#todayLabel").textContent = new Date().toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
 render();

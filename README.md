@@ -34,6 +34,7 @@ Big or small, decisions can feel harder when the reasons behind them disappear. 
 - **A review date you set:** leave a reminder for your future self to revisit the decision.
 - **Lessons that stay useful:** capture what happened and what you want to remember.
 - **Your journal travels with you:** export a JSON backup and import it later.
+- **Your preferred look:** switch between light and dark themes; your choice stays in this browser.
 
 ## A quick look inside
 
